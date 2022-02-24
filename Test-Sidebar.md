@@ -1,1 +1,0 @@
-Adding a sidebar test page.
